@@ -1,0 +1,9 @@
+dernier commit info
+
+date: 29/11/26
+auteur: gitster
+file changed: 1
+
+nb commits av: 2
+nb commits ap: 5
+AHHHHHHH
